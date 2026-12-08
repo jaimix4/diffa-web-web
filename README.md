@@ -1,5 +1,7 @@
 # Research groups: data-driven banners
 
+**Live demo: [jaimecaballero.com/diffa-web-web](https://jaimecaballero.com/diffa-web-web/)**
+
 A small demo for the [DIFFER](https://www.differ.nl) website: what the research-groups page could look like if each group's banner were made from real data. Each row shows a still graphic. Hovering over it starts the animation, and moving away pauses it.
 
 **Design and concept:** Jaime Caballero. The implementation was written with the help of an AI assistant (Claude); all design and conceptual decisions are Jaime's.

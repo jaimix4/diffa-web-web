@@ -49,7 +49,7 @@ h1 {
   margin: 0 0 calc(var(--cell-w) * 0.14) calc(var(--fs-h1) * -0.05);
 }
 
-.groups { border: var(--rule) solid var(--ink); }
+.groups { border: var(--rule) solid var(--ink); position: relative; }
 
 .group {
   display: grid;
@@ -92,7 +92,14 @@ h2 {
 .media canvas { color: var(--ink); }   /* PelletView reads the line colour from here */
 
 .credits {
-  margin-top: calc(var(--cell-w) * 0.06);
+  /* Spine text: outside the grid's left edge, reading bottom -> top, centred on the grid's height. */
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  margin-right: calc(var(--cell-w) * 0.12);
+  writing-mode: vertical-rl;
+  transform: translateY(-50%) rotate(180deg);
+  white-space: nowrap;
   font-weight: 300;
   font-size: var(--fs-p);
   line-height: 1.5;
