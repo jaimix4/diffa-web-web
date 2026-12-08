@@ -12,6 +12,10 @@ A static demo page, not part of any site and not meant to be published. It is bu
 
 Open `index.html` in a browser. A server isn't needed: there is no `fetch`, and the scripts are plain `<script>` tags. Roboto loads from Google Fonts, so it needs internet; offline it falls back to the system sans-serif.
 
+## Updating the live site (cache)
+
+The domain goes through Cloudflare, which tells browsers to keep files for 4 hours. So `index.html` links `css/style.css?v=N` and `js/*.js?v=N`. **Whenever you change the CSS or JS, bump N in `index.html`** in the same commit; otherwise browsers combine new HTML with old CSS and the layout breaks. To see your own change immediately: Cmd + Shift + R.
+
 ## Files
 
 ```
