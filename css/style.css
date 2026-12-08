@@ -58,6 +58,11 @@ h1 {
 }
 .group + .group { border-top: var(--rule) solid var(--ink); }
 
+/* A row that links somewhere: an invisible link stretched over the whole row. */
+.group.linked { position: relative; }
+.row-link { position: absolute; inset: 0; z-index: 1; }
+.row-link:focus-visible { outline: var(--rule) solid var(--ink); outline-offset: 4px; }
+
 .cell { height: var(--cell-h); position: relative; overflow: hidden; }
 
 .text {
