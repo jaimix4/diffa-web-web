@@ -34,7 +34,7 @@ T follows the same equation with χ and τ_T in place of D and τ_n. The pellet 
 
 ## Plasma surface-interaction
 
-A video of a plasma in the UPP linear plasma device at [DIFFER](https://www.differ.nl).
+A video of a plasma in [Upgraded Pilot-PSI (UPP)](https://www.differ.nl/facilities/upgraded-pilot-psi), a linear plasma device at [DIFFER](https://www.differ.nl).
 
 ## For web developers: how to put this on the site
 
