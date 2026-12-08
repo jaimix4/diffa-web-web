@@ -10,7 +10,7 @@ To view it, open `index.html` in a browser.
 
 ## Plasma micro-turbulence
 
-Turbulence at the edge of the TCV tokamak, from a 3D full-f gyrokinetic simulation with [Gkeyll](https://gkeyll.readthedocs.io) by Antoine Hoffmann. The video shows the ion-density fluctuations at the outboard midplane, from the hot core (left) into the scrape-off layer (right). The blobs that break off and travel outward are one of the ways heat and particles reach the wall.
+Turbulence at the edge of the TCV tokamak, from a 3D full-f gyrokinetic simulation with [Gkeyll](https://gkeyll.readthedocs.io) by Antoine Hoffmann. The video shows the ion-density fluctuations at the outboard midplane, from the hot core (left) into the scrape-off layer (right). The blobs that break off and travel outward are one of the ways heat and particles reach the wall. The data behind this video can be explored in full (both density species, the potential and a poloidal cross-section, frame by frame) in the [Gkeyll turbulence viewer](https://jaimecaballero.com/gkeyll-sim-viewer/).
 
 - A. C. D. Hoffmann, T. N. Bernard, M. Francisquez, G. W. Hammett, A. Hakim, *High-throughput full-f gyrokinetics of the tokamak boundary*, [arXiv:2605.01117](https://doi.org/10.48550/arXiv.2605.01117) (2026). Run 00101 (κ = 1.4, δ = −0.45).
 - Dataset: [doi:10.5281/zenodo.20146930](https://doi.org/10.5281/zenodo.20146930).
