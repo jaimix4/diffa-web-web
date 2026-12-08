@@ -1,0 +1,4 @@
+# Original (unconverted) videos: kept locally, too big for the repo
+media/PXL_*
+*.mov
+.DS_Store

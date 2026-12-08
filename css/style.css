@@ -1,0 +1,92 @@
+/* Research-groups banner demo (DIFFER website, draft). Layout follows the paper sketch:
+ * a heading, then one row per group, text on one side and the graphic on the other,
+ * alternating; thin black rules; cells keep the sketch's ~6:5 aspect ratio.
+ *
+ * Everything scales with one number, --cell-w (the width of one cell), so the type keeps
+ * the same proportion to the frames as in the sketch at any screen size. On a wide screen
+ * the grid stops growing and the extra width becomes white space at the sides. */
+
+:root {
+  --paper: #f6f1e8;      /* = the zero colour of the turbulence colormap, so the field melts into the page */
+  --ink: #111;
+  --rule: 2px;           /* line weight of the grid and of the profile line */
+  --ratio: 1.2;          /* cell width / height (sketch: ~1.22) */
+
+  /* One cell: at most ~38 % of the screen width, a row at most ~62 % of its height,
+     and never larger than 640 px or smaller than 300 px. */
+  --cell-w: clamp(300px, min(38vw, 62svh * var(--ratio)), 640px);
+  --cell-h: calc(var(--cell-w) / var(--ratio));
+
+  /* Type, as fractions of the cell width (measured off the sketch). */
+  --fs-h1: calc(var(--cell-w) * 0.165);
+  --fs-h2: calc(var(--cell-w) * 0.074);
+  --fs-p:  calc(var(--cell-w) * 0.031);
+  --pad-x: calc(var(--cell-w) * 0.09);
+  --pad-top: calc(var(--cell-h) * 0.18);
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+html { background: var(--paper); }
+body {
+  font-family: "Roboto", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: calc(2 * var(--cell-w));
+  margin: 0 auto;                     /* the white space at the sides */
+  padding: calc(var(--cell-w) * 0.14) 0 calc(var(--cell-w) * 0.3);
+}
+
+h1 {
+  font-weight: 400;
+  font-size: var(--fs-h1);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin: 0 0 calc(var(--cell-w) * 0.14) calc(var(--fs-h1) * -0.05);
+}
+
+.groups { border: var(--rule) solid var(--ink); }
+
+.group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  outline: none;
+}
+.group + .group { border-top: var(--rule) solid var(--ink); }
+
+.cell { height: var(--cell-h); position: relative; overflow: hidden; }
+
+.text {
+  padding: var(--pad-top) var(--pad-x) 0;
+  border-right: var(--rule) solid var(--ink);
+}
+/* Flipped rows: graphic on the left. The middle rule always belongs to the left cell,
+   so it sits at the same x in every row. */
+.group.flip .text { order: 2; border-right: 0; }
+.group.flip .media { border-right: var(--rule) solid var(--ink); }
+
+h2 {
+  font-weight: 400;
+  font-size: var(--fs-h2);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  margin-bottom: calc(var(--fs-h2) * 0.75);
+}
+.text p {
+  font-weight: 300;
+  font-size: var(--fs-p);
+  line-height: 1.5;
+  max-width: 32em;
+}
+
+.media video, .media canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.media canvas { color: var(--ink); }   /* PelletView reads the line colour from here */

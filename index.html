@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research groups</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="page">
+  <h1>Research groups</h1>
+
+  <section class="groups">
+
+    <article class="group" tabindex="0">
+      <div class="cell text">
+        <h2>Plasma<br>micro-turbulence</h2>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut,
+        placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero,
+        nonummy eget, consectetuer id, vulputate a, magna.</p>
+      </div>
+      <div class="cell media">
+        <!-- Gkeyll 3D TCV run 00101, outboard midplane, ion density fluctuation (export/make_turbulence_video.py) -->
+        <video data-kind="loop" src="media/turbulence-00101.mp4" poster="media/turbulence-00101.jpg"
+               muted playsinline preload="auto" aria-label="Simulated plasma turbulence"></video>
+      </div>
+    </article>
+
+    <article class="group flip" tabindex="0">
+      <div class="cell text">
+        <h2>Integrated<br>modelling</h2>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut,
+        placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero,
+        nonummy eget, consectetuer id, vulputate a, magna.</p>
+      </div>
+      <div class="cell media">
+        <!-- Pressure profile with pellet injection, live 1D model (js/pellet.js) -->
+        <canvas data-kind="model" role="img" aria-label="Plasma pressure profile responding to pellet injection"></canvas>
+      </div>
+    </article>
+
+    <article class="group" tabindex="0">
+      <div class="cell text">
+        <h2>Plasma<br>surface-interaction</h2>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Ut purus elit, vestibulum ut,
+        placerat ac, adipiscing vitae, felis. Curabitur dictum gravida mauris. Nam arcu libero,
+        nonummy eget, consectetuer id, vulputate a, magna.</p>
+      </div>
+      <div class="cell media">
+        <!-- UPP plasma, phone video (HLG HDR -> SDR, 6:5 crop); seamless loop; still = mid frame (see README) -->
+        <video data-kind="loop" src="media/upp.mp4" poster="media/upp.jpg"
+               muted playsinline preload="auto" aria-label="Plasma in the UPP experiment"></video>
+      </div>
+    </article>
+
+  </section>
+</main>
+<script src="js/pellet.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
