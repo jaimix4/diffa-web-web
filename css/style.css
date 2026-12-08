@@ -90,3 +90,12 @@ h2 {
   object-fit: cover;
 }
 .media canvas { color: var(--ink); }   /* PelletView reads the line colour from here */
+
+.credits {
+  margin-top: calc(var(--cell-w) * 0.06);
+  font-weight: 300;
+  font-size: var(--fs-p);
+  line-height: 1.5;
+}
+.credits a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.credits a:hover { text-decoration-thickness: 2px; }
